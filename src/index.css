@@ -1,0 +1,119 @@
+:root {
+  color: #171717;
+  background: #ece9e3;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #ece9e3;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #ece9e3;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.reader-shell {
+  min-height: 100vh;
+}
+
+.reader-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: rgba(236, 233, 227, 0.96);
+  border-bottom: 1px solid #d2cec6;
+  backdrop-filter: blur(8px);
+}
+
+.reader-toolbar label {
+  font-size: 0.875rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.reader-toolbar select {
+  min-width: 0;
+  width: min(32rem, 100%);
+  padding: 0.55rem 0.7rem;
+  color: #171717;
+  background: #fff;
+  border: 1px solid #bdb8ae;
+  border-radius: 0.35rem;
+}
+
+.reader-toolbar select:focus-visible {
+  outline: 2px solid #171717;
+  outline-offset: 2px;
+}
+
+.keyboard-hint {
+  margin-left: auto;
+  color: #68635b;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.comic-reader {
+  width: min(100%, 56rem);
+  margin: 0 auto;
+  padding: 1.25rem 0.75rem 3rem;
+}
+
+.pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  box-shadow: 0 0.35rem 1.4rem rgba(34, 30, 24, 0.12);
+}
+
+.reader-message {
+  margin: 4rem 0;
+  color: #68635b;
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .reader-toolbar {
+    gap: 0.5rem;
+    padding: 0.65rem 0.7rem;
+  }
+
+  .keyboard-hint {
+    display: none;
+  }
+
+  .comic-reader {
+    padding: 0.7rem 0.35rem 2rem;
+  }
+
+  .pages {
+    gap: 0.55rem;
+  }
+}
